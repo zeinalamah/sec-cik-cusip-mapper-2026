@@ -1,0 +1,46 @@
+You should edit config.py and run cli.py
+
+you should introduce multiple improvements to ensure the quality of the mapping
+
+specifically we must be aware of which companies we have mapped out of the 
+total number of companies that report to the SEC or listed on exchanges
+
+we should also map the CIK to ticker names 
+
+we should double check the processing to ensure no duplications
+
+we should investigate other filings types that can help us generate a higher quality mapping
+
+we should investigate other ways to benefit from the filings and the information they contain
+
+
+We should probably develop a system to track which CIKs we have mapped and which we have not and use additional 
+filings to attempt to find the missing mappings
+
+We need a way to list all the CIKs for all the firms our there
+
+We can have a list of all companies that are listed on exchanges with CUSIP and Tickers
+We can also use the SEC tickers list to identify the Tickers of companies as per the SEC
+
+This would allow us to construct a multi-dimensional mapping of CIKs, Tickers and CUSIPs and allow
+us to identify the companies that we have mapped and the companies that we have not mapped
+
+We should probably figure out a way to determine whether the CUSIPs we have are old 
+or new and ensure we always have the up to date ones.
+
+############################################################################################################
+############################################################################################################
+############################################################################################################
+The top two (after 13D/13G): Form 8-K (corporate actions) and Form 8-A / 8-A12B (registration of a class).
+
+8-K (corporate actions): When companies do reverse splits, name/ticker changes, or similar events, 
+the 8-K often states the “new CUSIP number” for the listed equity class—and the filing’s header 
+gives you the issuer CIK. Great for time-aware mapping and often mentions the trading symbol, too. 
+
+8-A / 8-A12B: Used to register a class of securities for listing; many of these filings (or their 
+incorporated descriptions) explicitly list the class CUSIP, and you always have the filer CIK. 
+Solid around IPOs/spin-offs and exchange moves.
+
+############################################################################################################
+############################################################################################################
+############################################################################################################

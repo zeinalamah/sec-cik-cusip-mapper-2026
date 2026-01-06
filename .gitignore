@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data and Logs
+data/
+logs/
+*.log
+
+# Personal/Old folders
+cik_cusip_mapper_new_updated - messy/
+cik_cusip_mapper_new_updated copy/
+cik_cusip_mapper_new_updated.zip/
+
+# Virtual Environment
+venv/
+ENV/
+.env
+
+# IDE
+.vscode/
+.idea/
